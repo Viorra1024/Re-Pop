@@ -1,0 +1,6 @@
+{
+  "name": "RE:POP — Seongsu Pop-up OS",
+  "description": "Retail, Reuse, Real-time — an AI & Circular Operating System prototype for pop-up stores in Seongsu-dong, Seoul.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
